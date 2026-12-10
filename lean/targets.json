@@ -24,6 +24,30 @@
           "value": "此猜想考察在原点附近拟合得到的有理指数幂表达式能否在整个正实数轴上给出严格上界。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero is outside the statement and gives equality of both expressions. There is no upper endpoint. All permitted inputs have a positive power base and denominator.",
+        "correspondence": {
+          "conclusion": "At every positive real input the proposed inequality puts the Gudermannian strictly below the source’s rational-power expression.",
+          "correspondence": "Unfolding the displayed target preserves the integrand, endpoints, coefficients, powers, strict relation and universal restriction in the original journal conjecture.",
+          "definitions": "The Gudermannian is the interval integral of the reciprocal of the real hyperbolic cosine. The comparison function uses the coefficients and exponent recorded in equations (16) and (17).",
+          "hypotheses": "The variable ranges over all real numbers with the only premise being strict positivity. The positivity of the power base follows on this domain.",
+          "reviewer": "site-review-FJE4Bu4VNCI1O8ST2JOauR1RibyFNaPcIBAv9f_mus8",
+          "scope": "The target covers the entire Conjecture 5. The inverse-function Conjecture 7 and the different bound in Conjecture 10 are separate questions.",
+          "source_statement": "The assigned source is Conjecture 5 after equation (18) in section 3, printed page 136 (PDF page 7). The defining integral occurs in section 1, printed page 131."
+        },
+        "dependencies": "The target uses Mathlib real hyperbolic cosine, real powers, real order and interval integration. TrureTuring is a dependency of the proposed disproof only.",
+        "domains": "The Gudermannian is real valued and the comparison is over the positive real half-line. The outer exponent 59/94 is real. The inner square uses natural exponent two on the real input.",
+        "evidence": {
+          "audit_sha256": "56c2d128e83b0b0ba1d217de1f8a4c8b3d4ff59e9f9998231cc3254b201ccf4e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a8aee11e13e338115087fbfb4fc5b99c7bc18d43c62b4fa593c35bf00581589c"
+        },
+        "nonvacuity": "Positive real inputs exist, including eight, and the positive base and denominator keep the power and division meaningful at every admitted input.",
+        "preparer": "site-publication-9deab427b96bcbbcb9a523000787468cc7b335da",
+        "reviewer": "site-review-FJE4Bu4VNCI1O8ST2JOauR1RibyFNaPcIBAv9f_mus8",
+        "source_sha256": "4645f571128c8017a5a4487bed5dd0bca3620b83360a9eba2e4b5d6654ad5634",
+        "target_digest": "db6c4531934fd2715c96f16d79a679b1bcf1ecd875e50766e3286ece91e1c939"
+      },
       "source": {
         "authors": [
           "Jun-Ling Sun",
@@ -35,7 +59,7 @@
         "revision": "9deab427b96bcbbcb9a523000787468cc7b335da",
         "sha256": "4645f571128c8017a5a4487bed5dd0bca3620b83360a9eba2e4b5d6654ad5634"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "db6c4531934fd2715c96f16d79a679b1bcf1ecd875e50766e3286ece91e1c939"
     }
   }
