@@ -1,0 +1,100 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Define the Gudermannian by $\\operatorname{gd}(x)=\\int_0^x \\operatorname{sech}(t)\\,dt$",
+      "id": "gudermannian-integral",
+      "lean_fragment": "(∫ t in (0 : ℝ)..x, (Real.cosh t)⁻¹)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "where $\\operatorname{sech}(t)=1/\\cosh t$.",
+      "id": "hyperbolic-secant",
+      "lean_fragment": "(∫ t in (0 : ℝ)..x, (Real.cosh t)⁻¹)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Is the following strict inequality true for every positive real number $x$?",
+      "id": "positive-real-domain",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ x : ℝ, 0 < x →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "The exponent $59/94$ denotes a real power of the positive base $1+\\frac{47}{105}x^2$.",
+      "id": "real-power-approximation",
+      "lean_fragment": "((59 / 35 : ℝ) * x) / (24 / 35 + (1 + (47 / 105 : ℝ) * x ^ 2) ^ (59 / 94 : ℝ))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$$\\operatorname{gd}(x) < \\frac{\\frac{59}{35}x}{\\frac{24}{35}+\\left(1+\\frac{47}{105}x^2\\right)^{59/94}}$$",
+      "id": "strict-upper-bound",
+      "lean_fragment": "(∫ t in (0 : ℝ)..x, (Real.cosh t)⁻¹) <\n      ((59 / 35 : ℝ) * x) / (24 / 35 + (1 + (47 / 105 : ℝ) * x ^ 2) ^ (59 / 94 : ℝ))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-9deab427b96bcbbcb9a523000787468cc7b335da",
+  "reading": {
+    "en": {
+      "contribution": "The target formalizes the whole universal conjecture using the defining integral and the displayed rational-power expression. The separate fixed TrureTuring theorem refutes it at the positive real input eight.",
+      "credit": "Jun-Ling Sun and Chao-Ping Chen pose Conjecture 5 on printed page 136 of their 2025 journal paper. The cited TrureTuring development provides the subsequent formal disproof.",
+      "motivation": "Sun and Chen fitted a rational-power expression near zero in equations (16)–(18). Conjecture 5 asks whether its strict upper bound extends to every positive real input.",
+      "statement": "Define the Gudermannian by $\\operatorname{gd}(x)=\\int_0^x \\operatorname{sech}(t)\\,dt$, where $\\operatorname{sech}(t)=1/\\cosh t$. Is the following strict inequality true for every positive real number $x$?\n\n$$\\operatorname{gd}(x) < \\frac{\\frac{59}{35}x}{\\frac{24}{35}+\\left(1+\\frac{47}{105}x^2\\right)^{59/94}}$$",
+      "title": "Sun–Chen Gudermannian Conjecture 5"
+    },
+    "zh": {
+      "contribution": "Lean 目标用定义积分及原文右侧的实数幂表达式形式化完整的全称猜想。另有固定版本的 TrureTuring 定理在正实数八处给出形式化否证。",
+      "credit": "Jun-Ling Sun 和 Chao-Ping Chen 在 2025 年期刊论文印刷第 136 页提出猜想 5。引用的 TrureTuring 形式化给出后续否证。",
+      "motivation": "Sun 与 Chen 在式 (16)–(18) 中给出古德曼函数在原点附近的有理指数幂近似。猜想 5 问这一近似能否在整个正实数轴上给出严格上界。",
+      "statement": "定义古德曼函数 $\\operatorname{gd}(x)=\\int_0^x \\operatorname{sech}(t)\\,dt$，其中 $\\operatorname{sech}(t)=1/\\cosh t$。是否对每个正实数 $x$ 都有下列严格不等式？\n\n$$\\operatorname{gd}(x) < \\frac{\\frac{59}{35}x}{\\frac{24}{35}+\\left(1+\\frac{47}{105}x^2\\right)^{59/94}}$$",
+      "title": "Sun–Chen 古德曼函数猜想 5"
+    }
+  },
+  "repository": "lean4human/L4H-20261210-112117-E0CF-sun-chen-2025-gudermannian-conjecture-5",
+  "review_scope": {
+    "boundary_cases": "Zero is outside the statement and gives equality of both expressions. There is no upper endpoint. All permitted inputs have a positive power base and denominator.",
+    "correspondence": {
+      "conclusion": "At every positive real input the proposed inequality puts the Gudermannian strictly below the source’s rational-power expression.",
+      "correspondence": "Unfolding the displayed target preserves the integrand, endpoints, coefficients, powers, strict relation and universal restriction in the original journal conjecture.",
+      "definitions": "The Gudermannian is the interval integral of the reciprocal of the real hyperbolic cosine. The comparison function uses the coefficients and exponent recorded in equations (16) and (17).",
+      "hypotheses": "The variable ranges over all real numbers with the only premise being strict positivity. The positivity of the power base follows on this domain.",
+      "reviewer": "site-review-FJE4Bu4VNCI1O8ST2JOauR1RibyFNaPcIBAv9f_mus8",
+      "scope": "The target covers the entire Conjecture 5. The inverse-function Conjecture 7 and the different bound in Conjecture 10 are separate questions.",
+      "source_statement": "The assigned source is Conjecture 5 after equation (18) in section 3, printed page 136 (PDF page 7). The defining integral occurs in section 1, printed page 131."
+    },
+    "dependencies": "The target uses Mathlib real hyperbolic cosine, real powers, real order and interval integration. TrureTuring is a dependency of the proposed disproof only.",
+    "domains": "The Gudermannian is real valued and the comparison is over the positive real half-line. The outer exponent 59/94 is real. The inner square uses natural exponent two on the real input.",
+    "nonvacuity": "Positive real inputs exist, including eight, and the positive base and denominator keep the power and division meaningful at every admitted input.",
+    "preparer": "site-publication-9deab427b96bcbbcb9a523000787468cc7b335da",
+    "reviewer": "site-review-FJE4Bu4VNCI1O8ST2JOauR1RibyFNaPcIBAv9f_mus8",
+    "source_sha256": "4645f571128c8017a5a4487bed5dd0bca3620b83360a9eba2e4b5d6654ad5634",
+    "target_digest": "db6c4531934fd2715c96f16d79a679b1bcf1ecd875e50766e3286ece91e1c939"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Jun-Ling Sun",
+      "Chao-Ping Chen"
+    ],
+    "locator": "§3, Conjecture 5 immediately after equation (18), printed p. 136 (PDF p. 7). The numerator and denominator are those of the approximation in equation (17).",
+    "path": "README.md",
+    "prior_credit": "Jun-Ling Sun and Chao-Ping Chen posed Conjecture 5 in the cited paper. The cited TrureTuring Lean development disproves the full conjecture at the positive real input 8.",
+    "revision": "9deab427b96bcbbcb9a523000787468cc7b335da",
+    "sha256": "4645f571128c8017a5a4487bed5dd0bca3620b83360a9eba2e4b5d6654ad5634"
+  },
+  "source_digest": "4645f571128c8017a5a4487bed5dd0bca3620b83360a9eba2e4b5d6654ad5634",
+  "sources": {
+    "README.md": {
+      "sha256": "4645f571128c8017a5a4487bed5dd0bca3620b83360a9eba2e4b5d6654ad5634"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Analysis.SpecialFunctions.Pow.Deriv\nimport Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp\nimport Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus\n\nopen MeasureTheory\n\ndef wishpool_target_prop : Prop :=\n  ∀ x : ℝ, 0 < x →\n    (∫ t in (0 : ℝ)..x, (Real.cosh t)⁻¹) <\n      ((59 / 35 : ℝ) * x) / (24 / 35 + (1 + (47 / 105 : ℝ) * x ^ 2) ^ (59 / 94 : ℝ))\n",
+    "state": "preparing",
+    "target_digest": "db6c4531934fd2715c96f16d79a679b1bcf1ecd875e50766e3286ece91e1c939"
+  },
+  "target_id": "proposition"
+}
