@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-112117-E0CF-sun-chen-2025-gudermannian-conjecture-5",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Define the Gudermannian by $\\operatorname{gd}(x)=\\int_0^x \\operatorname{sech}(t)\\,dt$, where $\\operatorname{sech}(t)=1/\\cosh t$. Is the following strict inequality true for every positive real number $x$?\n\n$$\\operatorname{gd}(x) < \\frac{\\frac{59}{35}x}{\\frac{24}{35}+\\left(1+\\frac{47}{105}x^2\\right)^{59/94}}$$",
+          "title": "Sun–Chen Gudermannian Conjecture 5",
+          "value": "The conjecture asks whether a rational-power expression fitted near zero gives a strict upper bound on the entire positive real axis."
+        },
+        "zh": {
+          "statement": "定义古德曼函数 $\\operatorname{gd}(x)=\\int_0^x \\operatorname{sech}(t)\\,dt$，其中 $\\operatorname{sech}(t)=1/\\cosh t$。是否对每个正实数 $x$ 都有下列严格不等式？\n\n$$\\operatorname{gd}(x) < \\frac{\\frac{59}{35}x}{\\frac{24}{35}+\\left(1+\\frac{47}{105}x^2\\right)^{59/94}}$$",
+          "title": "Sun–Chen 古德曼函数猜想 5",
+          "value": "此猜想考察在原点附近拟合得到的有理指数幂表达式能否在整个正实数轴上给出严格上界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jun-Ling Sun",
+          "Chao-Ping Chen"
+        ],
+        "locator": "§3, Conjecture 5 immediately after equation (18), printed p. 136 (PDF p. 7). The numerator and denominator are those of the approximation in equation (17).",
+        "path": "README.md",
+        "prior_credit": "Jun-Ling Sun and Chao-Ping Chen posed Conjecture 5 in the cited paper. The cited TrureTuring Lean development disproves the full conjecture at the positive real input 8.",
+        "revision": "9deab427b96bcbbcb9a523000787468cc7b335da",
+        "sha256": "4645f571128c8017a5a4487bed5dd0bca3620b83360a9eba2e4b5d6654ad5634"
+      },
+      "state": "preparing",
+      "target_digest": "db6c4531934fd2715c96f16d79a679b1bcf1ecd875e50766e3286ece91e1c939"
+    }
+  }
 }
